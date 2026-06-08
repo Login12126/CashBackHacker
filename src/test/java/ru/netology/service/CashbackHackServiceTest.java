@@ -1,8 +1,9 @@
 package ru.netology.service;
 
-import org.junit.jupiter.api.Test;
 
-import static org.junit.jupiter.api.Assertions.assertEquals;
+import org.junit.Test;
+
+import static org.junit.Assert.assertEquals;
 
 public class CashbackHackServiceTest {
     @Test
@@ -27,7 +28,7 @@ public class CashbackHackServiceTest {
     }
 
     @Test
-    public void shouldReturn999IfAmountIs1000() {
+    public void shouldReturn999IfAmountIs1001() {
         CashbackHackService cashbackHackService = new CashbackHackService();
         int amount = 1001;
         int actual = cashbackHackService.remain(amount);
